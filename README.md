@@ -1,0 +1,2 @@
+This mini project is used to convert currency exchanges between two contry and display them in window. here swap function is also there which is used to swap country and currency.
+suppose 1 usd(from)= 80 rupeees(to) then it becomes 80 ruppes(from) = 1 usd(to)
